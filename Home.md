@@ -10,6 +10,5 @@ Our highlights are:
 
 * People -> States (Location), Skills, Social accounts and Bio.
 * Communities -> State (Location), Type (Online, Offline or both), website, Bio and contact information.
-* Hubs -> State (Location), address and bio, website, services to be provided.
 * Promotions -> Promotion of targeted job opportunities, events, scholarships, competitions and any other information relevant to targeted audience.
  
